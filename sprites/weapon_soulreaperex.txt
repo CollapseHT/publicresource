@@ -1,0 +1,6 @@
+5
+weapon		640	legend/sr/640hud260	0	90	170	45
+weapon_s		640	legend/sr/640hud260	0	135	170	45
+ammo		640	legend/sr/640hud260	1	231	24	24
+ammo2		640	legend/sr/640hud224	49	231	24	24
+kill			640 	legend/sr/640hud260	172	16	48	16
